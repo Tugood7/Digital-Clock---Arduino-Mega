@@ -28,7 +28,7 @@ A modern digital clock built using Arduino and a 2.4" TFT display.
 
 | Main Screen |
 |------------|
-| ![Preview](images/preview.jpg) |
+| ![Preview](https://github.com/user-attachments/assets/3ebcd6b2-dc73-4703-ab62-0f9def8124a2) |
 
 ---
 
